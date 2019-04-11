@@ -1,6 +1,6 @@
 
 测试环境地址：lzminibeta.leadscar.cn
-1、接口名称：文章列表
+# 1、接口名称：文章列表
 请求地址: http://test.qas.com/index.php/news /index?user_id=1&page=1
 请求参数:user_id 
 请求方法：get
