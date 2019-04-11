@@ -36,8 +36,7 @@
         "add_time": "2016-11-28 09:40:12",
         "description": "<table align=\"center...",
         "cate_id2": 16,
-        "cate": [
-          
+        "cate": [  
         ]
       }
     ],
